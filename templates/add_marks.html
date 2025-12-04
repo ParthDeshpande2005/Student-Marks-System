@@ -1,0 +1,17 @@
+<h2>Add Marks</h2>
+
+<form method="POST">
+    Student:
+    <select name="student_id">
+        {% for s in students %}
+        <option value="{{ s[0] }}">{{ s[1] }}</option>
+        {% endfor %}
+    </select>
+    <br><br>
+
+    Subject: <input type="text" name="subject" required><br><br>
+    Marks Obtained: <input type="number" name="marks" required><br><br>
+    Max Marks: <input type="number" name="max_marks" required><br><br>
+
+    <button type="submit">Submit</button>
+</form>

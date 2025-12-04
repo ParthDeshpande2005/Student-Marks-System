@@ -1,0 +1,21 @@
+<h2>Performance Analysis</h2>
+
+<table border="1">
+    <tr>
+        <th>Name</th>
+        <th>Total Marks</th>
+        <th>Max Marks</th>
+        <th>Percentage</th>
+        <th>Grade</th>
+    </tr>
+
+    {% for r in results %}
+    <tr>
+        <td>{{ r[0] }}</td>
+        <td>{{ r[1] }}</td>
+        <td>{{ r[2] }}</td>
+        <td>{{ r[3] }}%</td>
+        <td>{{ r[4] }}</td>
+    </tr>
+    {% endfor %}
+</table>
